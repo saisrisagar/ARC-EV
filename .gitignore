@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated at run time -- reproduce with the scripts in scripts/
+artifacts/
+results/tables/
+results/run.log
+
+# results/figures/ is deliberately NOT ignored: the figures are committed so
+# the README renders on GitHub without anyone having to run the experiments.
+
+# Generated documents
+*.pdf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
